@@ -62,3 +62,4 @@ Set your context length to something realistic for your GPU on day one and stop 
 Text Generation Webui is an open source project distributed under its own licence. Model files, quantisation formats, and the OpenAI-compatible API are maintained by their respective authors. Windows 10 and Windows 11 are trademarks of Microsoft Corporation.
 
 <!-- m:594b59d2fc -->
+
